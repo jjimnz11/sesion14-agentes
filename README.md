@@ -91,9 +91,3 @@ Las métricas de formato no demuestran que todas las afirmaciones sean correctas
 
 He usado LangGraph porque me permite definir de forma explícita el estado compartido y el traspaso del investigador al redactor.
 He implementado el mismo equipo en CrewAI porque puedo expresar los roles y conectar sus tareas mediante contexto con una estructura sencilla.
-
-## Referencias técnicas que he consultado
-
-- [StateGraph de LangGraph](https://reference.langchain.com/python/langgraph/graph/state/StateGraph).
-- [Tareas y contexto en CrewAI](https://docs.crewai.com/en/concepts/tasks).
-- [Configuración del modelo en CrewAI](https://docs.crewai.com/en/concepts/llms).
