@@ -1,0 +1,18 @@
+{
+  "framework": "crewai",
+  "modelo": "llama3.2:3b",
+  "segundos": 48.18,
+  "palabras": 153,
+  "extension_correcta": true,
+  "titulos_correctos": true,
+  "citas_validas": true,
+  "uso_tokens": {
+    "total_tokens": 17002,
+    "prompt_tokens": 14114,
+    "cached_prompt_tokens": 0,
+    "completion_tokens": 2888,
+    "reasoning_tokens": 0,
+    "cache_creation_tokens": 0,
+    "successful_requests": 10
+  }
+}

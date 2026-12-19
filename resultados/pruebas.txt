@@ -1,0 +1,35 @@
+..........                                                               [100%]
+=============================== warnings summary ===============================
+tests/test_coordinacion.py::test_crewai_declara_dependencia_y_roles
+tests/test_coordinacion.py::test_crewai_declara_dependencia_y_roles
+tests/test_coordinacion.py::test_crewai_conserva_notas_al_pedir_correccion
+tests/test_coordinacion.py::test_crewai_conserva_notas_al_pedir_correccion
+  /private/tmp/sesion14-venv/lib/python3.12/site-packages/crewai/agent/core.py:552: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+    if self.function_calling_llm and not isinstance(
+
+tests/test_coordinacion.py::test_crewai_declara_dependencia_y_roles
+tests/test_coordinacion.py::test_crewai_declara_dependencia_y_roles
+tests/test_coordinacion.py::test_crewai_conserva_notas_al_pedir_correccion
+tests/test_coordinacion.py::test_crewai_conserva_notas_al_pedir_correccion
+  /private/tmp/sesion14-venv/lib/python3.12/site-packages/crewai/agent/core.py:560: DeprecationWarning: deprecated
+    if self.allow_code_execution:
+
+tests/test_coordinacion.py::test_crewai_declara_dependencia_y_roles
+tests/test_coordinacion.py::test_crewai_declara_dependencia_y_roles
+tests/test_coordinacion.py::test_crewai_conserva_notas_al_pedir_correccion
+tests/test_coordinacion.py::test_crewai_conserva_notas_al_pedir_correccion
+  /private/tmp/sesion14-venv/lib/python3.12/site-packages/crewai/agent/core.py:571: DeprecationWarning: deprecated
+    if self.reasoning and self.planning_config is None:
+
+tests/test_coordinacion.py::test_crewai_declara_dependencia_y_roles
+tests/test_coordinacion.py::test_crewai_conserva_notas_al_pedir_correccion
+  /private/tmp/sesion14-venv/lib/python3.12/site-packages/pydantic/main.py:280: UserWarning: A function callback cannot be saved in a checkpoint; it is dropped and will not run after a restore. Use a module-level named function instead.
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+
+tests/test_coordinacion.py::test_crewai_declara_dependencia_y_roles
+tests/test_coordinacion.py::test_crewai_conserva_notas_al_pedir_correccion
+  /private/tmp/sesion14-venv/lib/python3.12/site-packages/crewai/crew.py:659: DeprecationWarning: function_calling_llm is deprecated and will be removed in a future release.
+    if self.function_calling_llm and not isinstance(self.function_calling_llm, LLM):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+10 passed, 16 warnings in 1.18s
