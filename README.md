@@ -12,10 +12,10 @@ He reunido los resúmenes en [SALIDA_FINAL.md](SALIDA_FINAL.md). Conservo tambi�
 
 ## Los dos roles que he definido
 
-| Agente | Responsabilidad | Lo que entrega |
-|---|---|---|
-| Investigador | Consulto con él dos secciones de la documentación oficial de Python 3.12 y extraigo datos relevantes. | Notas breves con las citas `[1]` y `[2]`. |
-| Redactor | Le paso las notas y le pido una explicación en primera persona, sin añadir información externa. | Resumen de 80 a 320 palabras con ejemplos y citas. |
+| Agente       | Responsabilidad                                                                                       | Lo que entrega                                     |
+| ------------ | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| Investigador | Consulto con él dos secciones de la documentación oficial de Python 3.12 y extraigo datos relevantes. | Notas breves con las citas `[1]` y `[2]`.          |
+| Redactor     | Le paso las notas y le pido una explicación en primera persona, sin añadir información externa.       | Resumen de 80 a 320 palabras con ejemplos y citas. |
 
 He usado un patrón secuencial porque conozco el orden de la tarea. No necesito un supervisor que decida a quién llamar ni un tercer agente.
 
@@ -66,18 +66,18 @@ Puedo seleccionar otro modelo ya instalado con `OLLAMA_MODEL` y otro servidor co
 
 He guardado en cada carpeta de resultados las notas, el resumen, las métricas y `traza.json`. En LangGraph comparo `notas` con `notas_recibidas`. En CrewAI conservo además el contexto efectivo de la tarea redactora. Registro la verificación de ese contexto después de terminar la ejecución, no como una medición del instante en que empezó el redactor.
 
-| Archivo | Qué he incluido |
-|---|---|
-| `equipo_langgraph.py` | Mis dos nodos y el estado compartido. |
-| `equipo_crewai.py` | Mis dos roles, tareas y dependencia de contexto. |
-| `comun.py` | Mi tarea, instrucciones, lectura de documentos y validación. |
-| `datos/fuentes.json` | Los extractos originales, las URLs y la fecha de descarga. |
-| `resultados/langgraph/` | Las notas, el resumen y las evidencias del primer equipo. |
-| `resultados/crewai/` | Las notas, el resumen y las evidencias del segundo equipo. |
-| `SALIDA_FINAL.md` | Los dos resúmenes originales reunidos para la entrega. |
-| `resultados/comparativa.md` | Las medidas de las ejecuciones y mi comparación. |
-| `resultados/revision.md` | Mi revisión posterior del contenido y sus imprecisiones. |
-| `tests/test_coordinacion.py` | Mis pruebas de coordinación y casos de error. |
+| Archivo                      | Qué he incluido                                              |
+| ---------------------------- | ------------------------------------------------------------ |
+| `equipo_langgraph.py`        | Mis dos nodos y el estado compartido.                        |
+| `equipo_crewai.py`           | Mis dos roles, tareas y dependencia de contexto.             |
+| `comun.py`                   | Mi tarea, instrucciones, lectura de documentos y validación. |
+| `datos/fuentes.json`         | Los extractos originales, las URLs y la fecha de descarga.   |
+| `resultados/langgraph/`      | Las notas, el resumen y las evidencias del primer equipo.    |
+| `resultados/crewai/`         | Las notas, el resumen y las evidencias del segundo equipo.   |
+| `SALIDA_FINAL.md`            | Los dos resúmenes originales reunidos para la entrega.       |
+| `resultados/comparativa.md`  | Las medidas de las ejecuciones y mi comparación.             |
+| `resultados/revision.md`     | Mi revisión posterior del contenido y sus imprecisiones.     |
+| `tests/test_coordinacion.py` | Mis pruebas de coordinación y casos de error.                |
 
 ## Qué compruebo y qué límites reconozco
 
